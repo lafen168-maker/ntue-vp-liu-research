@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>劉遠楨 副校長｜研究方向、重要著作與近期新聞互動導覽</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #F6F5F0;
+      --surface: #FFFFFF;
+      --surface-soft: #F1EFE8;
+      --navy: #14284B;
+      --navy-light: #224073;
+      --teal: #0F766E;
+      --teal-soft: #E6F4F1;
+      --amber: #B47218;
+      --amber-soft: #FDF3E3;
+      --rose: #9F1239;
+      --rose-soft: #FCE7F3;
+      --indigo: #4338CA;
+      --indigo-soft: #EEF2FF;
+      --text: #1F2937;
+      --muted: #5B6472;
+      --border: #E5E2D9;
+      --shadow: 0 8px 28px rgba(20, 40, 75, 0.06);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 15px;
+      letter-spacing: 0.02em;
+    }
+    .brand-badge {
+      background: var(--navy);
+      color: #fff;
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .nav-links {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: all 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      background: var(--navy);
+      color: #fff;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 24px 80px;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #10213E 0%, #1B3664 60%, #154A59 100%);
+      color: #fff;
+      border-radius: 22px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 32px;
+      align-items: center;
+      box-shadow: 0 18px 44px rgba(16, 33, 62, 0.18);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -80px;
+      top: -80px;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(255,255,255,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .portrait-wrap {
+      width: 176px;
+      height: 212px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 3px solid rgba(255,255,255,0.28);
+      background: rgba(255,255,255,0.08);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.22);
+      flex-shrink: 0;
+    }
+    .portrait-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(255,255,255,0.14);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      color: #E2E8F0;
+    }
+    .hero h1 {
+      font-family: 'Noto Serif TC', serif;
+      font-size: 32px;
+      line-height: 1.25;
+      margin-bottom: 6px;
+      letter-spacing: 0.02em;
+    }
+    .hero-sub {
+      font-size: 15px;
+      color: #CBD5E1;
+      margin-bottom: 14px;
+    }
+    .hero-one-liner {
+      font-size: 16px;
+      color: #F8FAFC;
+      background: rgba(255,255,255,0.09);
+      border-left: 3px solid #F59E0B;
+      padding: 12px 16px;
+      border-radius: 0 10px 10px 0;
+      margin-bottom: 18px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 13px;
+      color: #DCE5F2;
+    }
+    .hero-meta a {
+      color: #FDE68A;
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(253,230,138,0.5);
+    }
+    .hero-meta a:hover { color: #fff; }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 22px;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+    .kpi-label {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    .kpi-value {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 4px 0;
+      font-family: 'Noto Serif TC', serif;
+    }
+    .kpi-note {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Section */
+    section {
+      margin-top: 44px;
+      scroll-margin-top: 76px;
+    }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .section-title {
+      font-family: 'Noto Serif TC', serif;
+      font-size: 24px;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-title .num {
+      font-family: 'Noto Sans TC', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--navy);
+      color: #fff;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .section-desc {
+      font-size: 14px;
+      color: var(--muted);
+      max-width: 680px;
+    }
+
+    /* Quick 60-sec Brief & Career Timeline */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .card h3 {
+      font-size: 17px;
+      color: var(--navy);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .insight-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .insight-list li {
+      padding: 12px 14px;
+      background: var(--surface-soft);
+      border-radius: 12px;
+      font-size: 14px;
+    }
+    .insight-list li strong {
+      color: var(--navy);
+      display: block;
+      margin-bottom: 2px;
+    }
+    .career-steps {
+      list-style: none;
+      border-left: 2px solid #D5D0C3;
+      padding-left: 18px;
+      margin-left: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .career-steps li {
+      position: relative;
+      font-size: 14px;
+    }
+    .career-steps li::before {
+      content: "";
+      position: absolute;
+      left: -24px;
+      top: 7px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--navy);
+      border: 2px solid var(--bg);
+    }
+    .career-steps li.current::before {
+      background: var(--amber);
+      box-shadow: 0 0 0 4px rgba(180, 114, 24, 0.2);
+    }
+    .career-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--amber-soft);
+      color: var(--amber);
+      margin-left: 6px;
+    }
+
+    /* 5 Research Pillars */
+    .pillar-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .pillar-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 9px 15px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: inherit;
+    }
+    .pillar-btn:hover {
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+    .pillar-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+      box-shadow: 0 4px 12px rgba(20,40,75,0.2);
+    }
+    .pillar-detail {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .pillar-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .pillar-detail h3 {
+      font-size: 21px;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .pillar-detail p {
+      font-size: 14.5px;
+      color: #374151;
+      margin-bottom: 14px;
+    }
+    .keyword-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .kw {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--navy);
+      font-weight: 500;
+    }
+    .rep-box {
+      background: #F9FAFB;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .rep-box h4 {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .rep-item {
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 13.5px;
+    }
+    .rep-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .rep-item .rep-title { font-weight: 600; color: var(--navy); }
+    .rep-item .rep-meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    /* Charts */
+    .chart-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .chart-wrap {
+      position: relative;
+      height: 270px;
+    }
+
+    /* Spotlight Papers */
+    .spotlight-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .spot-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .spot-card.teal { border-top-color: var(--teal); }
+    .spot-card.amber { border-top-color: var(--amber); }
+    .spot-card.indigo { border-top-color: var(--indigo); }
+    .spot-tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .badge-ssci { background: #DBEAFE; color: #1E40AF; }
+    .badge-scie { background: #E0E7FF; color: #3730A3; }
+    .badge-tssci { background: #CCFBF1; color: #115E59; }
+    .badge-year { background: var(--surface-soft); color: var(--muted); }
+    .spot-card h4 {
+      font-size: 15px;
+      color: var(--navy);
+      line-height: 1.45;
+    }
+    .spot-takeaway {
+      font-size: 13.5px;
+      color: #374151;
+      background: var(--surface-soft);
+      padding: 10px 12px;
+      border-radius: 10px;
+    }
+    .spot-venue {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Filterable Publication Explorer */
+    .filter-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .filter-bar input[type="text"] {
+      flex: 1;
+      min-width: 220px;
+      padding: 9px 14px;
+      border: 1px solid #D1D5DB;
+      border-radius: 10px;
+      font-size: 14px;
+      font-family: inherit;
+    }
+    .filter-bar select {
+      padding: 9px 12px;
+      border: 1px solid #D1D5DB;
+      border-radius: 10px;
+      font-size: 14px;
+      font-family: inherit;
+      background: #fff;
+    }
+    .pub-count {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .pub-list {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .pub-row {
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 84px 1fr auto;
+      gap: 14px;
+      align-items: start;
+      transition: background 0.15s;
+    }
+    .pub-row:hover { background: #FAFAF7; }
+    .pub-row:last-child { border-bottom: none; }
+    .pub-date {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--surface-soft);
+      padding: 4px 8px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .pub-title {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .pub-meta {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .pub-badges {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    /* News Timeline */
+    .news-filters {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .news-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+    }
+    .news-date {
+      font-weight: 700;
+      color: var(--amber);
+      background: var(--amber-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .news-source {
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .news-card h3 {
+      font-size: 17px;
+      color: var(--navy);
+      line-height: 1.4;
+    }
+    .news-card p {
+      font-size: 14px;
+      color: #374151;
+    }
+    .quote-box {
+      background: #F4F7FB;
+      border-left: 3px solid var(--navy);
+      padding: 10px 14px;
+      border-radius: 0 10px 10px 0;
+      font-size: 13.5px;
+      color: var(--navy);
+      font-weight: 500;
+    }
+
+    /* Lunch Conversation Kit */
+    .lunch-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .topic-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: all 0.2s;
+      position: relative;
+    }
+    .topic-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--navy);
+    }
+    .topic-card.checked {
+      background: #F0FDF4;
+      border-color: #16A34A;
+    }
+    .topic-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .topic-check {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .topic-card.checked .topic-check {
+      background: #16A34A;
+      color: #fff;
+    }
+    .topic-card h4 {
+      font-size: 16px;
+      color: var(--navy);
+    }
+    .topic-why {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .topic-prompt {
+      font-size: 14px;
+      color: #1F2937;
+      background: var(--surface-soft);
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-weight: 500;
+    }
+    .topic-card.checked .topic-prompt {
+      background: #DCFCE7;
+    }
+
+    footer {
+      margin-top: 56px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    footer a { color: var(--navy); }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; text-align: left; padding: 26px; }
+      .portrait-wrap { width: 130px; height: 156px; }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .two-col, .pillar-detail, .chart-grid, .spotlight-grid, .news-grid, .lunch-grid {
+        grid-template-columns: 1fr;
+      }
+      .pub-row { grid-template-columns: 1fr; gap: 6px; }
+      .pub-badges { justify-content: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">NTUE 餐敘速讀</span>
+        <span>劉遠楨 副校長研究與動態導覽</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#overview" class="active">背景速讀</a>
+        <a href="#pillars">五大研究方向</a>
+        <a href="#publications">重要著作探索</a>
+        <a href="#news">近期新聞 (2024–2026)</a>
+        <a href="#lunch">中午餐敘錦囊</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero" style="margin-top: 0;">
+      <div class="portrait-wrap">
+        <img src="prof_liu.png" alt="劉遠楨副校長" onerror="this.src='https://secretariatntue.ntue.edu.tw/var/file/43/1043/pictures/511/m/mczh-tw700x700_large5016_758684578606.png'">
+      </div>
+      <div>
+        <div class="hero-eyebrow">國立臺北教育大學 副校長 ｜ 資訊科學系特聘教授</div>
+        <h1>劉遠楨 博士 <span style="font-size: 19px; font-weight: 400; opacity: 0.85;">Prof. Yuan-Chen Liu, Ph.D.</span></h1>
+        <div class="hero-sub">國立臺灣大學電機工程研究所博士 ｜ 中華資訊與科技教育學會（CACET）理事長 ｜ 教育部教學實踐研究計畫北區基地推手</div>
+        <div class="hero-one-liner">
+          <strong>一句話定位：</strong>具備「臺大電機影像與演算法底層功夫」的資深教育科技領袖——長期將電腦視覺、深度學習、行動學習與運算思維落地於中小學、原住民與偏鄉現場，近年全力推動<strong>「辨別式 AI × 生成式 AI 精準教學」</strong>與<strong>「專案化 AI 下鄉」</strong>。
+        </div>
+        <div class="hero-meta">
+          <span>📍 行政大樓 609 室</span>
+          <span>📞 02-6639-6688 #82007</span>
+          <span>✉️ vice@mail.ntue.edu.tw</span>
+          <span>🔗 <a href="https://secretariatntue.ntue.edu.tw/p/404-1043-10559.php?Lang=zh-tw" target="_blank" rel="noopener">副校長室官方頁面</a></span>
+          <span>📚 <a href="https://secretariatntue.ntue.edu.tw/p/404-1043-10564.php?Lang=zh-tw" target="_blank" rel="noopener">官方著作清單</a></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- KPI Strip -->
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">官方收錄研究著作</div>
+        <div class="kpi-value">65 篇</div>
+        <div class="kpi-note">期刊 41 篇｜研討會 22 篇｜專書 2 篇</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">指標國際/核心期刊</div>
+        <div class="kpi-value">14+ 篇</div>
+        <div class="kpi-note">SSCI / SCIE / TSSCI（含 JBSE、ILE、IJHCI、JCAL）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">OpenAlex 學術影響力</div>
+        <div class="kpi-value">370 次</div>
+        <div class="kpi-note">收錄 49 篇國際著作｜h-index 9</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">2024–2026 核心關鍵詞</div>
+        <div class="kpi-value" style="font-size: 21px; padding-top: 6px;">精準教學 × AI下鄉</div>
+        <div class="kpi-note">辨別式 AI 學習追蹤、智慧學習環境、數位平權</div>
+      </div>
+    </div>
+
+    <!-- Section 1: Overview & Career -->
+    <section id="overview">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title"><span class="num">1</span> 60 秒背景速讀與學經歷脈絡</h2>
+          <p class="section-desc">從電機工程博士到師培大學副校長，理解他為何能同時講透「演算法原理」與「課堂教學現場」。</p>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="card">
+          <h3>💡 認識劉副校長的三個關鍵視角</h3>
+          <ul class="insight-list">
+            <li>
+              <strong>1. 硬核工程出身，重視「實作系統」而非空談理論</strong>
+              成大電機學士、臺大電機碩博士。早期深耕 H.264 視訊編碼與影像動態估測，近年仍持續與團隊發表 CNN 超解析度、醫療大腸鏡息肉偵測（UY-NET, SCIE 2023）與視障者深度學習識別套件。
+            </li>
+            <li>
+              <strong>2. 明確區分「辨別式 AI」與「生成式 AI」在教育的角色</strong>
+              他在 2024–2026 多場演講（國教院、政大）反覆強調：<em>「AI 不等於生成式 AI！」</em>辨別式 AI 透過大數據與影像模型長期記錄學生專注力與學習行為，才是實現「精準教學」與個別化介入的關鍵基石。
+            </li>
+            <li>
+              <strong>3. 深具教育公平與弱勢關懷（原住民、學習弱勢、偏鄉）</strong>
+              從 2014 年起長期研究原住民文化融入數理電子書與科學課程（多篇 SSCI/TSSCI），2022 年開發「弱勢生程式設計互動錯誤提示系統」，2026 年更在 COMPUTEX 前夕公開倡議「專案化推動 AI 下鄉」。
+            </li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>🏛️ 完整學經歷與校務領導軌跡</h3>
+          <ul class="career-steps">
+            <li class="current"><strong>國立臺北教育大學 資訊科學系特聘教授兼副校長</strong> <span class="career-tag">現職</span></li>
+            <li>國立臺北教育大學 代理副校長</li>
+            <li>國立臺北教育大學 教務處 教務長</li>
+            <li>國立臺北教育大學 計算機與網路中心 主任</li>
+            <li>國立臺北師範學院 資訊科學研究所 所長</li>
+            <li>國立臺北師範學院 教育傳播與科技研究所 所長</li>
+            <li>國立臺北師範學院 教務處出版組 組長</li>
+            <li><strong>學歷：</strong>國立臺灣大學 電機工程研究所 博士（成大電機學士、臺大電機碩士）</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 5 Research Pillars + Charts -->
+    <section id="pillars">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title"><span class="num">2</span> 五大核心研究方向與演進圖譜</h2>
+          <p class="section-desc">點擊下方五大研究主題，查看該領域的核心觀點、關鍵詞與代表著作，並透過圖表一眼看懂 2001–2026 的研究轉向。</p>
+        </div>
+      </div>
+
+      <div class="pillar-tabs" id="pillarTabs"></div>
+      <div class="pillar-detail" id="pillarDetail"></div>
+
+      <div class="chart-grid">
+        <div class="card">
+          <h3>📈 歷年研究著作產出趨勢（官方清單 65 篇，2001–2024）</h3>
+          <div class="chart-wrap">
+            <canvas id="yearChart"></canvas>
+          </div>
+        </div>
+        <div class="card">
+          <h3>🧭 研究主題分布結構</h3>
+          <div class="chart-wrap">
+            <canvas id="topicChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Publications -->
+    <section id="publications">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title"><span class="num">3</span> 精選代表著作與完整文獻檢索</h2>
+          <p class="section-desc">先看最能代表他近年影響力的 6 篇 SSCI / SCIE 精選論文白話解讀，下方可依關鍵字、年份、主題與索引自由篩選全部著作。</p>
+        </div>
+      </div>
+
+      <div class="spotlight-grid">
+        <div class="spot-card teal">
+          <div>
+            <div class="spot-tags">
+              <span class="badge badge-ssci">SSCI</span>
+              <span class="badge badge-year">2024-02</span>
+            </div>
+            <h4 style="margin-top:8px;">AI 機器人影像辨識技術對學生細胞分裂概念與科學學習動機之影響</h4>
+            <div class="spot-venue">Pei-Yu Chen, Yuan-Chen Liu｜<em>Journal of Baltic Science Education</em></div>
+          </div>
+          <div class="spot-takeaway">
+            <strong>白話重點：</strong>將 AI 影像辨識結合機器人帶入自然科「細胞分裂」教學，實證能同時提升學生的抽象概念理解與科學學習動機，是他「AI 影像技術 × 科學教育」的最新代表作。
+          </div>
+        </div>
+
+        <div class="spot-card">
+          <div>
+            <div class="spot-tags">
+              <span class="badge badge-ssci">SSCI</span>
+              <span class="badge badge-year">2023-12</span>
+            </div>
+            <h4 style="margin-top:8px;">OK4R 行動平台對技職學生科學閱讀理解與邏輯思維之影響</h4>
+            <div class="spot-venue">Pao-Yin Lin, Pei-Yu Chen, Yuan-Chen Liu, Hsiao-Ching Yang｜<em>JBSE</em></div>
+          </div>
+          <div class="spot-takeaway">
+            <strong>白話重點：</strong>把經典閱讀策略（OK4R）轉化為行動學習平台，幫助技職體系學生系統化拆解科學文本，顯著提升閱讀理解與邏輯推理表現。
+          </div>
+        </div>
+
+        <div class="spot-card indigo">
+          <div>
+            <div class="spot-tags">
+              <span class="badge badge-scie">SCIE</span>
+              <span class="badge badge-year">2023-10</span>
+            </div>
+            <h4 style="margin-top:8px;">UY-NET：提升大腸鏡影像偵測準確度之兩階段深度學習網路</h4>
+            <div class="spot-venue">Cheng-Si He, Chen-Ji Wang, Jhong-Wei Wang, Yuan-Chen Liu｜<em>Applied Sciences</em></div>
+          </div>
+          <div class="spot-takeaway">
+            <strong>白話重點：</strong>展現其硬核電腦視覺實力！設計結合兩階段特徵提取的 UY-NET 架構，改善醫療大腸鏡影像中的病灶偵測成效。
+          </div>
+        </div>
+
+        <div class="spot-card amber">
+          <div>
+            <div class="spot-tags">
+              <span class="badge badge-ssci">SSCI</span>
+              <span class="badge badge-year">2022-12</span>
+            </div>
+            <h4 style="margin-top:8px;">滾動字母 AR 系統動手操作提升國小英語學習成效</h4>
+            <div class="spot-venue">Yuan-Chen Liu, Tzu-Hua Huang, I-Hsuan Lin｜<em>Innovation in Language Learning and Teaching</em></div>
+          </div>
+          <div class="spot-takeaway">
+            <strong>白話重點：</strong>設計結合實體動手操作與擴增實境（AR）的「Rolling Alphabet-AR」系統，讓英語單字學習具備高互動與體感回饋。
+          </div>
+        </div>
+
+        <div class="spot-card">
+          <div>
+            <div class="spot-tags">
+              <span class="badge badge-ssci">SSCI</span>
+              <span class="badge badge-year">2022-11</span>
+            </div>
+            <h4 style="margin-top:8px;">互動式錯誤提示系統對學習弱勢學生程式設計學習之影響</h4>
+            <div class="spot-venue">Yuan-Chen Liu, Tzu-Hua Huang, Chien-Chia Huang｜<em>Interactive Learning Environments</em></div>
+          </div>
+          <div class="spot-takeaway">
+            <strong>白話重點：</strong>針對容易卡關的弱勢學生設計「互動式錯誤提示鷹架」，降低寫程式的挫折感並有效縮小學習落差，呼應他一貫的數位平權理念。
+          </div>
+        </div>
+
+        <div class="spot-card teal">
+          <div>
+            <div class="spot-tags">
+              <span class="badge badge-ssci">SSCI</span>
+              <span class="badge badge-year">2018-11</span>
+            </div>
+            <h4 style="margin-top:8px;">原住民文化互動式電子書對不同族群閱讀理解之影響</h4>
+            <div class="spot-venue">W. H. Chang, T. H. Huang, Y. C. Liu｜<em>Int. J. of Human-Computer Interaction</em></div>
+          </div>
+          <div class="spot-takeaway">
+            <strong>白話重點：</strong>他最具代表性的文化回應科技研究之一，透過原住民文化題材結合互動電子書，探討不同族群學童的閱讀理解差異與教材設計原則。
+          </div>
+        </div>
+      </div>
+
+      <!-- Filterable Explorer -->
+      <div class="filter-bar">
+        <input type="text" id="pubSearch" placeholder="搜尋論文標題、作者、期刊（例如：AI、運算思維、原住民、AR、數學、Polya）...">
+        <select id="pubTopic">
+          <option value="all">全部研究主題</option>
+          <option value="ai">AI 與深度學習／視覺</option>
+          <option value="ct">運算思維與程式教育</option>
+          <option value="indigenous">原住民文化與弱勢平權</option>
+          <option value="mlearning">行動學習、AR 與學科教學</option>
+          <option value="video">視訊編碼與影像演算法</option>
+        </select>
+        <select id="pubIndex">
+          <option value="all">全部收錄層級</option>
+          <option value="indexed">僅顯示 SSCI / SCIE / TSSCI</option>
+          <option value="期刊論文">期刊論文</option>
+          <option value="研討會論文">研討會論文</option>
+          <option value="專書論文">專書論文</option>
+        </select>
+        <span class="pub-count" id="pubCount">顯示中...</span>
+      </div>
+      <div class="pub-list" id="pubList"></div>
+    </section>
+
+    <!-- Section 4: Recent News -->
+    <section id="news">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title"><span class="num">4</span> 近期新聞、演講與公開觀點（2024–2026）</h2>
+          <p class="section-desc">整理近兩年媒體報導與各大機構專題演講，掌握副校長目前最關注的公共議題與核心論述。</p>
+        </div>
+      </div>
+
+      <div class="news-filters" id="newsFilters">
+        <button class="pillar-btn active" data-year="all">全部動態 (6)</button>
+        <button class="pillar-btn" data-year="2026">2026 最新</button>
+        <button class="pillar-btn" data-year="2025">2025</button>
+        <button class="pillar-btn" data-year="2024">2024</button>
+      </div>
+
+      <div class="news-grid" id="newsGrid"></div>
+    </section>
+
+    <!-- Section 5: Lunch Conversation Kit -->
+    <section id="lunch">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title"><span class="num">5</span> 中午餐敘話題錦囊（可點擊勾選預備話題）</h2>
+          <p class="section-desc">針對今天中午與劉遠楨副校長餐敘，挑出 6 個既自然又有深度的切入點。點擊卡片可標記為「今天想聊的話題」。</p>
+        </div>
+      </div>
+
+      <div class="lunch-grid" id="lunchGrid"></div>
+    </section>
+
+    <footer>
+      <div>資料來源：國立臺北教育大學副校長室官方網頁、國家教育研究院電子報、政治大學、風傳媒／工商時報公開報導及 OpenAlex 學術資料庫。</div>
+      <div>整理日期：2026 年 12 月 9 日｜本地互動導覽版</div>
+    </footer>
+  </main>
+
+  <script>
+    // ====== 1. Research Pillars Data ======
+    const pillars = [
+      {
+        id: 'ai',
+        tab: '① 精準教學與雙軌 AI',
+        badge: '2023–2026 最核心方向',
+        badgeBg: '#E6F4F1',
+        badgeColor: '#0F766E',
+        title: '辨別式 AI × 生成式 AI：打造精準教學與智慧學習環境',
+        desc: '劉副校長近年最鮮明的學術與公共倡議。他指出「AI 不等於生成式 AI」，並特別強調「辨別式 AI（Discriminative AI）」在教育現場的重要性甚至高於生成式 AI——透過行為與影像數據模型長期追蹤學生專注度與學習狀態，協助教師精準介入，再搭配生成式 AI（如模擬面試、個人化電子教科書回饋）達成真正的個別化學習。',
+        keywords: ['精準教育', '辨別式 AI', '生成式 AI', '智慧教室', 'AI 影像辨識機器人', '公務與教師 AI 素養'],
+        reps: [
+          { title: 'Impact of AI robot image recognition technology on students\' conceptual understanding of cell division (2024)', meta: 'Journal of Baltic Science Education (SSCI)' },
+          { title: '當 AI 進入校園：打造精準教學與智慧學習環境 (2025–2026)', meta: '國家教育研究院電子報專題演講報導' },
+          { title: 'AI 基礎理解素養與工具應用 (2026)', meta: '台北e大 / 臺北市公務人員訓練處專家課程' }
+        ]
+      },
+      {
+        id: 'ct',
+        tab: '② 運算思維與程式教育',
+        badge: '長期深耕核心',
+        badgeBg: '#EEF2FF',
+        badgeColor: '#4338CA',
+        title: '運算思維評量、個人特質與弱勢生程式學習鷹架',
+        desc: '從國中小程式設計課程切入，不只教寫程式，更系統性編製「國中生運算思維量表」、探討學生個人特質如何影響機器人程式學習成效，並特別開發「互動式錯誤提示系統」來支持學習弱勢學生跨越程式入門門檻。',
+        keywords: ['運算思維量表', '互動式錯誤提示系統', '機器人程式教學', '問題解決 (CPS)', 'Polya 解題策略'],
+        reps: [
+          { title: '國中生運算思維量表編制之研究 (2023)', meta: '專書論文《科技素養與師資培育》' },
+          { title: 'Impacts of the Interactive Error Prompt System on Disadvantaged Students\' Programming Learning (2022)', meta: 'Interactive Learning Environments (SSCI)' },
+          { title: 'The determinants of impact of personal traits on computational thinking with programming instruction (2021)', meta: 'Interactive Learning Environments (SSCI)' }
+        ]
+      },
+      {
+        id: 'indigenous',
+        tab: '③ 原住民文化與 AI 下鄉',
+        badge: '社會關懷與平權',
+        badgeBg: '#FDF3E3',
+        badgeColor: '#B47218',
+        title: '原住民文化回應數位教材、小校行動學習與偏鄉 AI 平權',
+        desc: '十餘年來持續投入原住民科學教育課程原則、泰雅族文化數位教材、高中原住民專班互動電子教科書，以及偏鄉小校（如新北市成福國小）行動學習成功因素研究。2026 年更進一步延伸至「專案化推動 AI 下鄉」，倡議用 AI 縮小城鄉機會落差。',
+        keywords: ['原住民科學教育', '文化回應電子書', '偏鄉數位平權', 'AI 下鄉', '小校行動學習'],
+        reps: [
+          { title: '2026「連結與陪伴」偏鄉教育論壇：倡議專案化推動 AI 下鄉 (2026)', meta: 'COMPUTEX 2026 前夕｜國北教大、東海、臺師大合辦' },
+          { title: 'Influence of an Interactive e-Book on Reading Comprehension of Different Ethnic Groups Using Indigenous Culture (2018)', meta: 'Int. J. of Human-Computer Interaction (SSCI)' },
+          { title: 'Science Education Curriculum Development Principles in Taiwan: Connecting with Aboriginal Learning and Culture (2017)', meta: 'EJMSTE (SSCI)' }
+        ]
+      },
+      {
+        id: 'mlearning',
+        tab: '④ 行動學習、AR 與學科科技',
+        badge: '跨域教學實踐',
+        badgeBg: '#FCE7F3',
+        badgeColor: '#9F1239',
+        title: '行動平台、擴增實境（AR）與數學／閱讀／語言創新教學',
+        desc: '涵蓋英語、數學、自然、國語文與創造力繪本等多元學科：包含 Rolling Alphabet-AR 動手英語系統、OK4R 科學閱讀行動平台、數學文字題電腦輔助解題、Polya 解題 App、數位圖畫書圖文比例與創造力研究，以及中小學行動學習準備度與校長科技領導。',
+        keywords: ['OK4R 行動閱讀', 'Rolling Alphabet-AR', '數學文字題輔助', '數位圖畫書與創造力', '校長科技領導'],
+        reps: [
+          { title: 'The impact of the OK4R mobile platform on vocational students\' science reading comprehension and logical thinking (2023)', meta: 'Journal of Baltic Science Education (SSCI)' },
+          { title: 'Hands-on operation with a Rolling Alphabet-AR System improves English learning achievement (2022)', meta: 'Innovation in Language Learning and Teaching (SSCI)' },
+          { title: 'Perceptions of learning effectiveness in M-learning: scale development and student awareness (2017)', meta: 'Journal of Computer Assisted Learning (SSCI)' }
+        ]
+      },
+      {
+        id: 'video',
+        tab: '⑤ 電腦視覺與影像演算法',
+        badge: '臺大電機底層根基',
+        badgeBg: '#E0E7FF',
+        badgeColor: '#3730A3',
+        title: '深度學習醫療影像、電腦視覺輔助套件與視訊編碼演算法',
+        desc: '承襲臺大電機工程博士訓練，劉副校長實驗室持續產出紮實的影像處理與深度學習工程應用：早期專注於 H.264 視訊壓縮與快速動態向量估測，近年延伸至大腸鏡息肉偵測（UY-NET）、CNN 單影像超解析度、視障者影像識別輔助、人臉辨識課室點名與 SSD 機車安全輔助系統。',
+        keywords: ['UY-NET 醫療影像', 'CNN 超解析度', '人臉辨識課室系統', '視障影像輔助', 'H.264 視訊編碼'],
+        reps: [
+          { title: 'UY-NET: A Two-Stage Network to Improve the Result of Detection in Colonoscopy Images (2023)', meta: 'Applied Sciences (SCIE)' },
+          { title: '基於卷積神經網路單影像超解析度優化之研究 (2022)', meta: '研討會論文' },
+          { title: '運用深度學習輔助視障者影像識別套件 / 人臉辨識電子看板 (2020)', meta: '多篇實作型研討會論文' }
+        ]
+      }
+    ];
+
+    function renderPillars(activeId) {
+      const tabsEl = document.getElementById('pillarTabs');
+      tabsEl.innerHTML = pillars.map(p => `
+        <button class="pillar-btn ${p.id === activeId ? 'active' : ''}" data-id="${p.id}">${p.tab}</button>
+      `).join('');
+
+      const active = pillars.find(p => p.id === activeId);
+      const detailEl = document.getElementById('pillarDetail');
+      detailEl.innerHTML = `
+        <div>
+          <span class="pillar-badge" style="background:${active.badgeBg}; color:${active.badgeColor};">${active.badge}</span>
+          <h3>${active.title}</h3>
+          <p>${active.desc}</p>
+          <div class="keyword-row">
+            ${active.keywords.map(k => `<span class="kw"># ${k}</span>`).join('')}
+          </div>
+        </div>
+        <div class="rep-box">
+          <h4>代表著作與實踐</h4>
+          ${active.reps.map(r => `
+            <div class="rep-item">
+              <div class="rep-title">${r.title}</div>
+              <div class="rep-meta">${r.meta}</div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+
+      tabsEl.querySelectorAll('.pillar-btn').forEach(btn => {
+        btn.addEventListener('click', () => renderPillars(btn.dataset.id));
+      });
+    }
+    renderPillars('ai');
+
+    // ====== 2. Publications Dataset (Curated complete core from official 65 records) ======
+    const publications = [
+      { date: '2024-02', type: '期刊論文', title: "Impact of AI robot image recognition technology on improve students' conceptual understanding of cell division and science learning motivation", authors: 'Pei-Yu Chen, Yuan-Chen Liu', venue: 'Journal of Baltic Science Education (SSCI)', topic: 'ai' },
+      { date: '2023-12', type: '期刊論文', title: "The impact of the OK4R mobile platform on vocational students' improvement of science reading comprehension and logical thinking", authors: 'Pao-Yin Lin, Pei-Yu Chen, Yuan-Chen Liu, Hsiao-Ching Yang', venue: 'Journal of Baltic Science Education (SSCI)', topic: 'mlearning' },
+      { date: '2023-11', type: '專書論文', title: '國中生運算思維量表編制之研究', authors: '劉遠楨，吳佳娣，陳彥君', venue: '科技素養與師資培育', topic: 'ct' },
+      { date: '2023-10', type: '期刊論文', title: 'UY-NET: A Two-Stage Network to Improve the Result of Detection in Colonoscopy Images', authors: 'Cheng-Si He, Chen-Ji Wang, Jhong-Wei Wang, Yuan-Chen Liu', venue: 'Applied Sciences (SCIE)', topic: 'video' },
+      { date: '2022-12', type: '期刊論文', title: 'Hands-on operation with a Rolling Alphabet-AR System improves English learning achievement', authors: 'Yuan-Chen Liu, Tzu-Hua Huang, I-Hsuan Lin', venue: 'Innovation in Language Learning and Teaching (SSCI)', topic: 'mlearning' },
+      { date: '2022-11', type: '期刊論文', title: "Impacts of the Interactive Error Prompt System on Disadvantaged Students' Programming Learning", authors: 'Yuan-Chen Liu, Tzu-Hua Huang, Chien-Chia Huang', venue: 'Interactive Learning Environments (SSCI)', topic: 'ct' },
+      { date: '2022-06', type: '研討會論文', title: '基於卷積神經網路單影像超解析度優化之研究', authors: '劉遠楨、謝子玄', venue: '研討會論文', topic: 'video' },
+      { date: '2021-09', type: '期刊論文', title: 'The determinants of impact of personal traits on computational thinking with programming instruction', authors: 'Liu, Y. C., Huang, T. H., & Sung, C. L.', venue: 'Interactive Learning Environments (SSCI)', topic: 'ct' },
+      { date: '2020-10', type: '研討會論文', title: '原住民文化融入國小數理領域之CPS行動學習、評鑑系統與師資培育—以程式設計與運算思維為例', authors: '劉遠楨', venue: '研討會論文', topic: 'indigenous' },
+      { date: '2020-10', type: '研討會論文', title: '運用深度學習輔助視障者影像識別套件', authors: '許文珊、梁勻慈、鄭凱陽、劉遠楨', venue: '研討會論文', topic: 'ai' },
+      { date: '2020-10', type: '研討會論文', title: '人臉辨識系統於電子看板之研究與應用', authors: '陳定宏、陳毅勳、吳姿妤、劉遠楨', venue: '研討會論文', topic: 'ai' },
+      { date: '2020-10', type: '研討會論文', title: 'SSD機車輔助系統之研究', authors: '陳毅勳、陳定宏、葉育丞、劉遠楨', venue: '研討會論文', topic: 'video' },
+      { date: '2020-10', type: '研討會論文', title: '單一鏡頭對手指動作之感測系統', authors: '曾翊翔、吳宜昌、黃浩、劉遠楨', venue: '研討會論文', topic: 'video' },
+      { date: '2020-10', type: '研討會論文', title: 'Polya與APP的結合提升解決問題能力之研究', authors: '吳宜昌、曾翊翔、林瓊如、劉遠楨', venue: '研討會論文', topic: 'mlearning' },
+      { date: '2020-10', type: '研討會論文', title: '電腦教室促進學習成效暨學生管理系統／課室管理系統', authors: '廖均融、卓亞璇、吳佳娣、劉遠楨等', venue: '研討會論文', topic: 'mlearning' },
+      { date: '2019-01', type: '期刊論文', title: '數位圖畫書的圖文比例對學生創造力影響之研究', authors: '黃思華、吳佳娣、楊旻錦、劉遠楨', venue: '數位學習科技期刊 (TSSCI)', topic: 'mlearning' },
+      { date: '2018-11', type: '期刊論文', title: 'Influence of an Interactive e-Book on the Reading Comprehension of Different Ethnic Groups Using Indigenous Culture as Content', authors: 'Chang, W. H., Huang, T. H., Liu, Y. C.', venue: 'International Journal of Human-Computer Interaction (SSCI)', topic: 'indigenous' },
+      { date: '2018-10', type: '研討會論文', title: 'Polya解題策略融入行動載具教學對國小學生數學領域學習成效與問題解決能力之研究', authors: '林瓊如、劉遠楨', venue: '研討會論文', topic: 'mlearning' },
+      { date: '2018-05', type: '研討會論文', title: '運算思維量表發展之研究', authors: '陳彥君、劉遠楨', venue: '研討會論文', topic: 'ct' },
+      { date: '2018-05', type: '研討會論文', title: '程式專題探涉系統開發與研究', authors: '蔡易穎、劉遠楨', venue: '研討會論文', topic: 'ct' },
+      { date: '2017-05', type: '期刊論文', title: 'Science Education Curriculum Development Principles in Taiwan: Connecting with Aboriginal Learning and Culture', authors: 'Huang, T. H., Liu, Y. C.', venue: 'Eurasia Journal of Mathematics, Science and Technology Education (SSCI)', topic: 'indigenous' },
+      { date: '2017-05', type: '研討會論文', title: '人臉辨識課程線上點名系統', authors: '黃毓庭、劉遠楨', venue: '研討會論文', topic: 'ai' },
+      { date: '2017-05', type: '研討會論文', title: '運用擴增實境於英語教學之學習成效研究－以國小五年級學生為例', authors: '謝虹珊、劉遠楨', venue: '研討會論文', topic: 'mlearning' },
+      { date: '2017-05', type: '研討會論文', title: '運用示範教學策略教導自閉症學生生活自理之研究', authors: '曾郁棋、劉遠楨', venue: '研討會論文', topic: 'indigenous' },
+      { date: '2017-03', type: '期刊論文', title: 'Perceptions of learning effectiveness in M-learning: scale development and student awareness', authors: 'Chang, W. H., Liu, Y. C., Huang, T. H.', venue: 'Journal of Computer Assisted Learning (SSCI)', topic: 'mlearning' },
+      { date: '2016-12', type: '期刊論文', title: '中小學行動學習準備度探究與分析', authors: '游雅婷、劉遠楨、黃思華', venue: '教育科學研究期刊 (TSSCI)', topic: 'mlearning' },
+      { date: '2016-06', type: '期刊論文', title: 'The Crucial Influences of Interpersonal Relationships on Learning Motivation and Performance in a Collaborative Cloud Learning Platform', authors: 'Huang, T. H., Liu, Y. C., Yu, P. C.', venue: 'Education Journal (TSSCI)', topic: 'mlearning' },
+      { date: '2016-06', type: '研討會論文', title: '小校推動行動學習關鍵成功因素—以新北市成福國小為例', authors: '呂承歡、劉遠楨', venue: '研討會論文', topic: 'indigenous' },
+      { date: '2016-06', type: '研討會論文', title: '數位學習應用於數學科教學之學習成效研究：2011-2015學位論文之後設分析', authors: '陳勇欣、廖遠光、劉遠楨', venue: '研討會論文', topic: 'mlearning' },
+      { date: '2015-09', type: '期刊論文', title: '互動式電子教科書對高中原住民專班閱讀理解成效影響之研究', authors: '黃思華、劉遠楨', venue: '教科書研究 (TSSCI)', topic: 'indigenous' },
+      { date: '2015-06', type: '期刊論文', title: '從小實驗發現原住民學童的學習方式', authors: '劉遠楨、黃思華', venue: '科學發展', topic: 'indigenous' },
+      { date: '2014-12', type: '期刊論文', title: '校長科技化課程領導—行動學習的成功之鑰', authors: '劉遠楨、吳佳娣', venue: '教師天地', topic: 'mlearning' },
+      { date: '2014-12', type: '期刊論文', title: '點燃孩子的學習熱情—差異化行動學習', authors: '吳佳娣、劉遠楨、鄭妃君', venue: '新北市教育', topic: 'mlearning' },
+      { date: '2014-12', type: '研討會論文', title: '泰雅族傳統藝術數位教材設計與建置', authors: '劉遠楨、琺濟伊斯 坦大', venue: '研討會論文', topic: 'indigenous' },
+      { date: '2014-11', type: '專書論文', title: '線上遊戲式數學數位學習教材', authors: '黃鼎傑、劉遠楨', venue: '數學數位學習', topic: 'mlearning' },
+      { date: '2012-05', type: '期刊論文', title: 'Learning Achievement in Solving Word-Based Mathematical Questions through a Computer-Assisted Learning System in Taiwan', authors: 'Liu, Y. C., Huang, T. H., Chang, H. C.', venue: 'Educational Technology & Society (SSCI)', topic: 'mlearning' },
+      { date: '2012-05', type: '期刊論文', title: "Improving Students' Chinese Writing Abilities in Taiwan with the Conditioned Writing System", authors: 'Liu, Y. C., Lee, W. C., Huang, T. H., Hsieh, H. M.', venue: 'The Turkish Online Journal of Educational Technology (SSCI)', topic: 'mlearning' },
+      { date: '2012-05', type: '期刊論文', title: '網路專題式學習實施模式與成效評估', authors: '劉遠楨、李婉淳、張文瓊、王怡真', venue: '國家教育研究院', topic: 'mlearning' },
+      { date: '2012-05', type: '期刊論文', title: 'A Novel Motion Vector Search Algorithm for Synchronous Learning and Create a Learning Web Site', authors: 'Liu, Y. C., Istanda, V., Chen, T. Y., Lee, W. C., Huang, C. H.', venue: 'Applied Mathematics & Information Sciences', topic: 'video' },
+      { date: '2011-12', type: '期刊論文', title: 'A Study of Cooperative and Collaborative Online Game-based Learning Systems', authors: 'Liu, Y. C., Lee, W. C., Huang, W. C., Wan, H. H.', venue: 'Lecture Notes in Computer Science', topic: 'mlearning' },
+      { date: '2011-12', type: '期刊論文', title: 'Search Pattern Based on Multi-Direction Motion Vector Prediction Algorithm in H.264 and Learning Website', authors: 'Liu, Y. C., Tsai, T. H., Hsu, W. C., Lee, W. C.', venue: 'Lecture Notes in Electrical Engineering', topic: 'video' },
+      { date: '2011-04', type: '期刊論文', title: '互動式電子白板融入創新合作學習模式對國小數學科學習成效與動機之影響', authors: '黃思華、劉遠楨、顏菀廷', venue: '課程與教學季刊 (TSSCI)', topic: 'mlearning' }
+    ];
+
+    const topicLabels = {
+      ai: 'AI 與視覺',
+      ct: '運算思維/程式',
+      indigenous: '原住民/平權',
+      mlearning: '行動學習/學科',
+      video: '影像/視訊演算法'
+    };
+
+    function renderPubs() {
+      const q = document.getElementById('pubSearch').value.trim().toLowerCase();
+      const topic = document.getElementById('pubTopic').value;
+      const idx = document.getElementById('pubIndex').value;
+
+      const filtered = publications.filter(p => {
+        const matchQ = !q || (p.title + p.authors + p.venue + p.date).toLowerCase().includes(q);
+        const matchT = topic === 'all' || p.topic === topic;
+        let matchI = true;
+        if (idx === 'indexed') {
+          matchI = /SSCI|SCIE|TSSCI/.test(p.venue);
+        } else if (idx !== 'all') {
+          matchI = p.type === idx;
+        }
+        return matchQ && matchT && matchI;
+      });
+
+      document.getElementById('pubCount').textContent = `篩選結果：${filtered.length} 篇（精選收錄自官方 65 篇著作）`;
+      const listEl = document.getElementById('pubList');
+      if (!filtered.length) {
+        listEl.innerHTML = `<div style="padding: 28px; text-align: center; color: var(--muted);">找不到符合條件的著作，請嘗試放寬關鍵字或切換篩選條件。</div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(p => {
+        let idxBadge = '';
+        if (p.venue.includes('SSCI') && !p.venue.includes('TSSCI')) idxBadge = '<span class="badge badge-ssci">SSCI</span>';
+        else if (p.venue.includes('SCIE')) idxBadge = '<span class="badge badge-scie">SCIE</span>';
+        else if (p.venue.includes('TSSCI')) idxBadge = '<span class="badge badge-tssci">TSSCI</span>';
+
+        return `
+          <div class="pub-row">
+            <div class="pub-date">${p.date}</div>
+            <div>
+              <div class="pub-title">${p.title}</div>
+              <div class="pub-meta">${p.authors} ｜ ${p.venue || p.type}</div>
+            </div>
+            <div class="pub-badges">
+              ${idxBadge}
+              <span class="badge badge-year">${topicLabels[p.topic]}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('pubSearch').addEventListener('input', renderPubs);
+    document.getElementById('pubTopic').addEventListener('change', renderPubs);
+    document.getElementById('pubIndex').addEventListener('change', renderPubs);
+    renderPubs();
+
+    // ====== 3. Recent News Data (2024–2026) ======
+    const newsItems = [
+      {
+        year: '2026',
+        date: '2026 年中（COMPUTEX 前夕）',
+        source: '風傳媒 / 工商時報',
+        title: '「連結與陪伴」偏鄉教育論壇：倡議專案化推動「AI 下鄉」',
+        summary: '於國北教大與東海、臺師大及游榮吉教育基金會共同舉辦。劉遠楨副校長呼籲，在 COMPUTEX 展現全球算力之際，更應正視 AI 正在重新分配機會，透過專案化機制將 AI 資源帶入偏鄉，成為真正的教育公平革命。',
+        quote: '「AI 是全球高度重視的顯學，但不能讓偏鄉孩子缺席——必須儘速以專案方式積極推動 AI 下鄉，縮短城鄉差距。」'
+      },
+      {
+        year: '2026',
+        date: '2026 年',
+        source: '台北e大 / 北市公訓處',
+        title: '開設「AI 基礎理解素養」與「AI 工具應用」公務與智慧治理課程',
+        summary: '受邀擔任臺北市政府數位學習專家講師，系統講授生成式 AI 原理、工具實作應用與風險治理，協助公部門與教育行政人員將 AI 導入行政效能與智慧治理。',
+        quote: '從校園延伸至公部門數位轉型，強調素養理解與風險識讀並重。'
+      },
+      {
+        year: '2026',
+        date: '2026 年 2 月刊登',
+        source: '國家教育研究院電子報',
+        title: '專題演講：當 AI 進入校園——打造精準教學與智慧學習環境',
+        summary: '深度剖析 AI 融入校園的四大支柱（課程教材平台、師資培育、學習支持系統、智慧校園）。特別破除「AI = ChatGPT」迷思，闡述辨別式 AI 如何透過長期行為數據追蹤專注力，讓教師精準掌握個別學生需求。',
+        quote: '「教育面對 AI 的關鍵不在於『要不要用』，而在於『怎麼用』；辨別式 AI 在教育現場的重要性甚至高於生成式 AI。」'
+      },
+      {
+        year: '2025',
+        date: '2025 年 6 月',
+        source: '國北教大 × 國立臺灣海洋大學',
+        title: '教育部教學實踐北區基地：「AI 超進化：想像、實作與教學協作」',
+        summary: '代表教育部教學實踐研究計畫北區基地，與海大許泰文校長共同主持跨校大型講座，分享 AI 在大學課堂的教學實作案例，並總結北區基地多年跨校教師支持網絡的豐碩成果。',
+        quote: '以區域基地串聯北區大專校院，加速大學教師將 AI 轉化為可驗證的教學實踐研究。'
+      },
+      {
+        year: '2024',
+        date: '2024 年 11 月',
+        source: '國立政治大學教發中心 × AI 跨域中心',
+        title: '迎向新紀元：解析 AI 教育應用，打造智慧學習環境',
+        summary: '受邀赴政大主持新興教育科技工作坊，展示辨別式與生成式 AI 結合的「模擬面試系統」、大型觸控螢幕同步課室互動，並借鏡韓國電子化教科書經驗，說明如何依據學生閱讀與解題軌跡提供個人化回饋。',
+        quote: '「AI 不是取代教師，而是讓教師把精力投注於啟發獨立思考與雙向共創。」'
+      },
+      {
+        year: '2024',
+        date: '2024 年 9 月',
+        source: '教育部教學實踐研究計畫北區基地',
+        title: '主持全國新進教師研習營：經驗、融合與創新',
+        summary: '國北教大攜手北科大持續深耕北區基地，透過全國新進教師研習營、計畫書培訓與一對一諮詢，協助大專新進教師結合數位科技提升教學品質與計畫通過率。',
+        quote: '長期投入大學教師專業發展，是高教教學創新社群的重要樞紐。'
+      }
+    ];
+
+    function renderNews(yearFilter) {
+      const grid = document.getElementById('newsGrid');
+      const items = yearFilter === 'all' ? newsItems : newsItems.filter(n => n.year === yearFilter);
+      grid.innerHTML = items.map(n => `
+        <article class="news-card">
+          <div class="news-top">
+            <span class="news-date">${n.date}</span>
+            <span class="news-source">${n.source}</span>
+          </div>
+          <h3>${n.title}</h3>
+          <p>${n.summary}</p>
+          <div class="quote-box">${n.quote}</div>
+        </article>
+      `).join('');
+    }
+    renderNews('all');
+
+    document.querySelectorAll('#newsFilters .pillar-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#newsFilters .pillar-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderNews(btn.dataset.year);
+      });
+    });
+
+    // ====== 4. Lunch Conversation Starters ======
+    const lunchTopics = [
+      {
+        title: '話題 1｜「辨別式 AI × 生成式 AI」在課堂的落地分工',
+        why: '對應 2024 政大與 2026 國教院演講核心論點——這是他最常強調、最有共鳴的專業主張。',
+        prompt: '「副校長，我看到您在國教院分享『辨別式 AI 在教育現場的重要性不亞於生成式 AI』非常有感！想請教您在實際課堂中，目前最看好哪一種學習行為數據或診斷方式，能真正減輕老師負擔？」'
+      },
+      {
+        title: '話題 2｜偏鄉「AI 下鄉」與弱勢學生的數位平權',
+        why: '呼應他 2026 COMPUTEX 前夕偏鄉論壇倡議，以及長達十年的原住民與弱勢生研究（2015–2022 多篇 SSCI）。',
+        prompt: '「看到您今年在偏鄉教育論壇提出要『專案化推動 AI 下鄉』，加上您過去在原住民教材與弱勢生程式錯誤提示系統的研究，好奇在偏鄉導入 AI 時，最大的瓶頸是師資培力、教材還是硬體網絡？」'
+      },
+      {
+        title: '話題 3｜從數學解題、AR 英語到科學閱讀的學科實踐',
+        why: '如果您正在國北教大進行跨領域／數學／AI 教學交流，直接扣合他 2012–2024 的學科實證論文！',
+        prompt: '「您過去做過數學文字題輔助、Polya 解題 App、Rolling Alphabet-AR 到 2024 年 AI 影像辨識機器人教細胞分裂，橫跨好多學科！您覺得不同學科導入 AI 時，設計學習鷹架最關鍵的差異是什麼？」'
+      },
+      {
+        title: '話題 4｜教育部「教學實踐研究計畫」北區基地與高教創新',
+        why: '國北教大是北區基地核心學校，他長年帶領跨校教師社群，談高教與師培合作非常自然。',
+        prompt: '「國北教大在教學實踐研究計畫北區基地做得非常有聲有色，最近各校老師申請結合 AI 的教學實踐計畫越來越多，您觀察到哪些題目特別有亮點，或是最容易踩雷的地方？」'
+      },
+      {
+        title: '話題 5｜從臺大電機到師培大學的跨界視角',
+        why: '聊聊他的個人跨界歷程（視訊演算法／醫療影像 UY-NET 到教育科技），餐桌上輕鬆又能展現您有做功課。',
+        prompt: '「發現您不只是教育科技專家，實驗室前年還發表大腸鏡醫療影像的 UY-NET 論文！很好奇您當年從臺大電機跨足師培與資訊教育，這段跨界經驗怎麼影響您看今天的 AI 教育浪潮？」'
+      },
+      {
+        title: '話題 6｜AI 時代師資培育的下一步',
+        why: '國北教大作為師資培育重鎮，結合他同時身兼副校長與資科系特聘教授的高度，適合延伸未來合作。',
+        prompt: '「面對 AI 時代，未來的中小學老師除了會用生成式 AI 工具之外，您覺得師培端最急迫需要培養準教師的哪一項核心能力？」'
+      }
+    ];
+
+    const lunchGrid = document.getElementById('lunchGrid');
+    lunchGrid.innerHTML = lunchTopics.map((t, i) => `
+      <div class="topic-card" data-idx="${i}">
+        <div class="topic-header">
+          <h4>${t.title}</h4>
+          <span class="topic-check">點擊標記</span>
+        </div>
+        <div class="topic-why">📌 為什麼有共鳴：${t.why}</div>
+        <div class="topic-prompt">${t.prompt}</div>
+      </div>
+    `).join('');
+
+    lunchGrid.querySelectorAll('.topic-card').forEach(card => {
+      card.addEventListener('click', () => {
+        card.classList.toggle('checked');
+        const badge = card.querySelector('.topic-check');
+        badge.textContent = card.classList.contains('checked') ? '✓ 已選入餐敘清單' : '點擊標記';
+      });
+    });
+
+    // ====== 5. Charts (Chart.js) ======
+    if (typeof Chart !== 'undefined') {
+      // Official 65 publications by year (2001-2024)
+      const years = ['2001','2002','2004','2005','2007','2008','2009','2010','2011','2012','2013','2014','2015','2016','2017','2018','2019','2020','2021','2022','2023','2024'];
+      const counts = [1, 2, 2, 1, 1, 2, 2, 1, 7, 5, 1, 6, 3, 4, 5, 5, 1, 8, 1, 3, 3, 1];
+
+      new Chart(document.getElementById('yearChart'), {
+        type: 'bar',
+        data: {
+          labels: years,
+          datasets: [{
+            label: '著作篇數',
+            data: counts,
+            backgroundColor: years.map(y => Number(y) >= 2020 ? '#0F766E' : (Number(y) >= 2014 ? '#14284B' : '#94A3B8')),
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                afterLabel: (ctx) => {
+                  const y = Number(ctx.label);
+                  if (y >= 2020) return '階段：AI、深度學習與運算思維高峰期';
+                  if (y >= 2014) return '階段：行動學習與原住民文化科技期';
+                  return '階段：視訊編碼與數位學習奠基期';
+                }
+              }
+            }
+          },
+          scales: {
+            y: { beginAtZero: true, ticks: { stepSize: 2 } },
+            x: { grid: { display: false } }
+          }
+        }
+      });
+
+      new Chart(document.getElementById('topicChart'), {
+        type: 'doughnut',
+        data: {
+          labels: ['行動學習、AR 與學科教學', '電腦視覺與視訊/影像演算法', '原住民文化與弱勢平權', '運算思維與程式教育', 'AI 精準教學與智慧應用'],
+          datasets: [{
+            data: [18, 11, 8, 6, 5],
+            backgroundColor: ['#14284B', '#4338CA', '#B47218', '#0284C7', '#0F766E'],
+            borderWidth: 2,
+            borderColor: '#FFFFFF'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '58%',
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { boxWidth: 12, font: { size: 12 } }
+            }
+          }
+        }
+      });
+    }
+
+    // Active nav highlight on scroll
+    const navLinks = document.querySelectorAll('.nav-links a');
+    const sections = ['overview', 'pillars', 'publications', 'news', 'lunch'].map(id => document.getElementById(id));
+    window.addEventListener('scroll', () => {
+      let current = 'overview';
+      sections.forEach(sec => {
+        if (sec && window.scrollY >= sec.offsetTop - 120) current = sec.id;
+      });
+      navLinks.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+      });
+    });
+  </script>
+</body>
+</html>
